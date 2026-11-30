@@ -40,7 +40,7 @@ Tools & Technologies
 
 Project Dashboard
 
-![Inbound Logistics Dashboard](Inbound Logistics Dashboard.png)
+![Inbound Logistics Dashboard](Inbound%20Logistics%20Dashboard.png)
 
 Disclaimer
 
