@@ -40,7 +40,7 @@ Tools & Technologies
 
 Project Dashboard
 
-Dashboard screenshots and authorized project documentation will be added here.
+[Inbound Logistics Dashboard](Inbound Logistics Dashboard.png)
 
 Disclaimer
 
