@@ -2,48 +2,49 @@ Hero Inbound Logistics Analysis
 
 Project Overview
 
-A data analysis project developed during my internship at Hero Middle East & Africa, focusing on inbound logistics operations and warehouse performance.
+A Power BI data analysis project developed during my internship at Hero Middle East & Africa, focusing on inbound logistics operations and warehouse performance.
 
-The project aims to transform operational data into meaningful insights to support logistics monitoring and data-driven decision-making.
+The project transforms operational data into meaningful insights to support logistics monitoring, performance evaluation, and data-driven decision-making.
 
 Business Objectives
 
 - Monitor inbound purchase orders and received quantities.
-- Analyze pallet receipts and truck volume.
+- Analyze pallet receipts and truck activity.
 - Track stock distribution across warehouses, locations, and materials.
-- Evaluate monthly performance and Month-over-Month (MoM) growth.
-- Monitor warehouse utilization and days over capacity.
+- Evaluate monthly inbound performance and MoM growth.
+- Monitor warehouse utilization and capacity constraints.
 
-Key Performance Indicators
+Key Performance Indicators (KPIs)
 
-- Total Purchase Orders: 418
-- Total Received Units: 103M
-- Pallet Receipts
-- Truck Volume
-- Warehouse Utilization
-- Days Over Capacity
+KPI| Value
+Inbound Purchase Orders| 418
+Total Quantity| 103M
+Pallet Receipts| 1M
+Truck Analysis| 4.91K
+
+Key Analysis Areas
+
+- Monthly Performance: Month-over-Month (MoM) Growth.
+- Warehouse Performance: Warehouse Utilization % and Days Over Capacity.
+- Stock Analysis: Quantity distribution by stock.
+- Location Analysis: Inbound quantities across warehouse locations.
+- Material Analysis: Quantity analysis by material.
 
 Tools & Technologies
 
 - Power BI
 - Power Query
 - Data Cleaning & Transformation
+- Data Modeling
 - Data Visualization
 
-Key Analysis Areas
+Project Dashboard
 
-- Monthly inbound performance
-- Warehouse and location analysis
-- Material-level analysis
-- Stock and capacity monitoring
-
-Dashboard
-
-Dashboard screenshots and project documentation will be added here.
+Dashboard screenshots and authorized project documentation will be added here.
 
 Disclaimer
 
-This project is presented for portfolio and educational purposes. No confidential company information should be shared without authorization.
+This project is presented for portfolio and educational purposes. Confidential company information and operational data are not shared without authorization.
 
 Author
 
